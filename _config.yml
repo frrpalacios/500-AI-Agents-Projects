@@ -1,0 +1,29 @@
+# Jekyll configuration for the GitHub Pages site.
+#
+# GitHub Pages builds this repository with the default "primer" theme and the
+# github-pages gem (see .github/workflows/jekyll-gh-pages.yml). This file makes
+# local builds reproducible and lets `jekyll build`/`jekyll serve` run without a
+# GitHub API token by providing the metadata the theme would otherwise fetch
+# from the GitHub API.
+
+title: "500+ AI Agent Projects / UseCases"
+description: "A curated collection of AI agent use cases across industries, showcasing practical applications and linking to open-source projects for implementation."
+
+# Default GitHub Pages theme (explicit so local builds match production).
+theme: jekyll-theme-primer
+
+# Provide the github metadata the primer theme reads so offline/token-less
+# local builds don't call the GitHub API.
+github:
+  private: false
+  license:
+
+# Exclude repo files that shouldn't be part of the built site.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .cursor
+  - CONTRIBUTION.md
+  - LICENSE
+  - README.md~
